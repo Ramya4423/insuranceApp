@@ -101,12 +101,6 @@ The Breast Cancer Wisconsin Prediction project demonstrates the practical applic
 
 ---
 
-## 👩‍💻 Author
-
-**VSM**
-
----
-
 ## 📄 Disclaimer
 
 This project is intended for educational and learning purposes only. It should not be used as a substitute for professional medical diagnosis, treatment, or healthcare advice.
